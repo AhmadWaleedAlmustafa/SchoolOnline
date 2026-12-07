@@ -72,3 +72,5 @@ src/
     └── java/com/bootcamp/onlineschool/
         └── OnlineSchoolApplicationTests.java
 ```
+## Lecture Practice.
+ - This lecture explains git & github concepts , we Learn How to deal with   -git & github , and the method for controlling code versions 
